@@ -1,5 +1,7 @@
 # Tren Turístico Las Flores – Barranquilla
 
+> **This feed is now maintained in [gtfs-colombia-ferroviario](https://github.com/ColombiaTransit/gtfs-colombia-ferroviario/tree/main/feeds/barranquilla-tren-las-flores).** [Download the current gtfs-tren-las-flores.zip](https://github.com/ColombiaTransit/gtfs-colombia-ferroviario/releases/latest/download/gtfs-tren-las-flores.zip). Existing releases here remain available for previous consumers.
+
 Experimental, assumption-based static GTFS feed for the Las Flores–Puerto Mocho tourist tram.
 
 **Important:** departure times are modeled, not an official published timetable. The 20-minute headway is based on a visitor report, and the 10-minute travel time is based on Quilla Life. Two concurrently operating trains are assumed. The TaQui-reported last return at 17:30 remains unresolved and is not included in the model.
